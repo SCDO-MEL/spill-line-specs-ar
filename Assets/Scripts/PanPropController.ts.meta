@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/5fe12f5e-b0f5-4b7a-be99-25bc7c9ab71b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 529e14ec-522b-4814-bf77-6a012b4fd6c8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 529e14ec-522b-4814-bf77-6a012b4fd6c8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1dea56b0-f321-4c2c-907a-621dbdb20382
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1dea56b0-f321-4c2c-907a-621dbdb20382>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b9e07c3c-eb57-4bf2-9989-05f22883b259
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    flame: false
+    knob: false
+    lid: false
+    lidAnchor: false
+    pan: false
+    panBody: false
+    panHandle: false
+    state: false
+    stoveAnchor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - state: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      stoveAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lidAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      pan: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      panBody: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      panHandle: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      flame: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lid: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      knob: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 state
+    - // @input SceneObject stoveAnchor
+    - // @input SceneObject lidAnchor
+    - // @input SceneObject pan
+    - // @input SceneObject panBody
+    - // @input SceneObject panHandle
+    - // @input SceneObject flame
+    - // @input SceneObject lid
+    - // @input SceneObject knob

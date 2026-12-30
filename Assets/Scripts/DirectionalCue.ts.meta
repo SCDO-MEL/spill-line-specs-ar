@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/9c133ddd-46a7-4688-ba9f-4fcafd258eee>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 16f47913-b119-46d8-81a5-35cac489869c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 16f47913-b119-46d8-81a5-35cac489869c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1d853963-d0f9-44e3-b097-b160aae70d64
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1d853963-d0f9-44e3-b097-b160aae70d64>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e51e18d7-1d09-4dc6-a005-c8666cb999f7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrow: false
+    arrowLabel: false
+    audioComponent: false
+    cameraObject: false
+    lidAnchor: false
+    state: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - state: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lidAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      arrow: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      arrowLabel: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+      audioComponent: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 state
+    - // @input SceneObject cameraObject
+    - // @input SceneObject lidAnchor
+    - // @input SceneObject arrow
+    - // @input Component.Text3D arrowLabel
+    - // @input Component.AudioComponent audioComponent

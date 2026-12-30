@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/d8d1b84f-99eb-4bf2-bb9f-d9e3041f20e6>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 05538dcf-eabd-444f-9635-b6d4b971ee80
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 05538dcf-eabd-444f-9635-b6d4b971ee80
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 46c56219-f038-4972-be17-0abbf8a012db
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/46c56219-f038-4972-be17-0abbf8a012db>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 94d6c84a-de1a-4844-9dd5-e654ad6a88fa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    placementStep: false
+    state: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - state: Placement
+      placementStep: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string state = "Placement"'
+    - // @input float placementStep

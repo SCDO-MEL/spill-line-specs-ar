@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/bda93312-65cb-4fd9-994f-0a0b6cd0a686>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 53ef0101-842f-48db-bd6f-d55ef92ff213
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 53ef0101-842f-48db-bd6f-d55ef92ff213
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a34aacea-3deb-4f18-916c-0862bc660ce6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a34aacea-3deb-4f18-916c-0862bc660ce6>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5570d990-5aeb-46b8-8653-11494c2b8c8b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    lidAnchor: false
+    lidMarker: false
+    lidMarkerButton: false
+    placementSurface: false
+    placementSurfaceButton: false
+    skipButton: false
+    state: false
+    stoveAnchor: false
+    stoveMarker: false
+    stoveMarkerButton: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - state: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stoveAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lidAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stoveMarker: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lidMarker: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      skipButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stoveMarkerButton: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      lidMarkerButton: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      placementSurface: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      placementSurfaceButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 state
+    - // @input SceneObject cameraObject
+    - // @input SceneObject stoveAnchor
+    - // @input SceneObject lidAnchor
+    - // @input SceneObject stoveMarker
+    - // @input SceneObject lidMarker
+    - // @input SceneObject skipButton
+    - // @input AssignableType_2 stoveMarkerButton
+    - // @input AssignableType_3 lidMarkerButton
+    - // @input SceneObject placementSurface
+    - // @input AssignableType_4 placementSurfaceButton

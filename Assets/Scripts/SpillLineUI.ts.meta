@@ -1,0 +1,80 @@
+- !<AssetImportMetadata/f3636f5b-e488-48f8-a2a1-3b84a65309e2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1008a972-f2b0-4a50-9be1-a472280a709d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1008a972-f2b0-4a50-9be1-a472280a709d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f43980f5-d734-49cc-b439-f6af16ba914f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f43980f5-d734-49cc-b439-f6af16ba914f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fb8671a1-d972-4ac7-916d-469d5dfe5ad1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchorPlacement: false
+    doneOneButton: false
+    doneTwoButton: false
+    flareButton: false
+    placementButton: false
+    placementPanel: false
+    readyPanel: false
+    replayButton: false
+    safePanel: false
+    state: false
+    stepOnePanel: false
+    stepTwoPanel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - state: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      anchorPlacement: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      placementPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      readyPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stepOnePanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stepTwoPanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      safePanel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      placementButton: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      flareButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      doneOneButton: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      doneTwoButton: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      replayButton: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 state
+    - // @input AssignableType_2 anchorPlacement
+    - // @input SceneObject placementPanel
+    - // @input SceneObject readyPanel
+    - // @input SceneObject stepOnePanel
+    - // @input SceneObject stepTwoPanel
+    - // @input SceneObject safePanel
+    - // @input AssignableType_3 placementButton
+    - // @input AssignableType_4 flareButton
+    - // @input AssignableType_5 doneOneButton
+    - // @input AssignableType_6 doneTwoButton
+    - // @input AssignableType_7 replayButton
