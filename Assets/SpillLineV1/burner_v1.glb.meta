@@ -1,24 +1,24 @@
 - !<AssetImportMetadata/db751e24-1f04-4c33-a78d-74e56b9ab794>
   ImportedAssetIds:
-    .hidden/mat_0: !<reference> 5ec3414f-8bac-4ad4-898b-aaa720e9b1a6
+    .hidden/BurnerBase: !<reference> 2128b552-581d-43ca-83c1-a7305874da95
     26ba073d67b9d0dd: !<reference> 8b1f3031-5b6e-48cb-833c-03445d3fee06
     88ab437fd121cc69: !<reference> 22c209ed-c29c-42ff-8f74-35da3bf829c0
     8c2c6f3cf8d060fd: !<reference> 5a450df3-b867-4ffb-b38e-03608299a61c
     95a6dd333f1b0b17: !<reference> 3d196c93-5efd-4f62-a87d-1fd5c322882f
-    Materials/mat_0: !<reference> 3fa0e2bf-e8be-4c26-a590-a7bbfa950801
-    Materials/mat_0|mat_0|GraphPassInfo: !<reference> 1b33e5d8-c64b-4943-af05-d057e6589733
-    Materials/mat_1: !<reference> 677ff5c4-a8df-4679-ae91-c6b203e84e10
-    Materials/mat_1|mat_1|GraphPassInfo: !<reference> ca8bb08a-e7bd-4afe-a547-72720a95184d
-    Materials/mat_2: !<reference> e23b0c50-da4c-4eda-b35c-12522f0594da
-    Materials/mat_2|mat_2|GraphPassInfo: !<reference> f4680cb0-268a-4d26-bfdd-df238e02ba83
-    Materials/mat_3: !<reference> ec1d81ba-5245-45e7-9a33-092f6a4b40b1
-    Materials/mat_3|mat_3|GraphPassInfo: !<reference> 8533b30e-4624-43ba-8399-dcbacc7b1aba
-    Materials/mat_4: !<reference> c6c255a6-2b25-495f-9e4c-eb9fad07eaba
-    Materials/mat_4|mat_4|GraphPassInfo: !<reference> c2217df2-1cf9-4105-891a-b5d967297090
-    Materials/mat_5: !<reference> cd5c9907-c4fb-437c-ba7f-47d2ff6e4736
-    Materials/mat_5|mat_5|GraphPassInfo: !<reference> 32a253fb-b85b-4348-ac24-5e4e08f7366b
-    Materials/mat_6: !<reference> 33be0744-d433-4903-b097-6d0d8fbbea5a
-    Materials/mat_6|mat_6|GraphPassInfo: !<reference> cf171b73-7ce1-492d-9dd0-cdfa800a813b
+    Materials/BurnerBase: !<reference> 69837e24-9440-4ab6-9743-9d1f0eb12376
+    Materials/BurnerBase|BurnerBase|GraphPassInfo: !<reference> 7ef8488c-6ee4-4082-bb3e-31d000261b28
+    Materials/GrateRing: !<reference> 28ec77ad-d66b-46a4-8821-fb63254458cb
+    Materials/GrateRing|GrateRing|GraphPassInfo: !<reference> febbed02-720a-4029-948d-7c5991a43bb8
+    Materials/HeatCoilGlow: !<reference> 6c3b79b7-ce4a-4db7-9409-ddb1bbd1b1d1
+    Materials/HeatCoilGlow|HeatCoilGlow|GraphPassInfo: !<reference> 2a9564b9-4d89-4a36-9071-6a128b54d9b8
+    Materials/Prong135: !<reference> a49d1502-3828-4c54-8080-56c5bb800d8c
+    Materials/Prong135|Prong135|GraphPassInfo: !<reference> 2794f7db-6255-46d3-8895-f86be51b2e4f
+    Materials/Prong225: !<reference> de6ffdff-2baa-486e-8174-ce29c62bc6a3
+    Materials/Prong225|Prong225|GraphPassInfo: !<reference> 59d478b0-3ec5-4ed1-892c-8c39c503d71f
+    Materials/Prong315: !<reference> 4484634c-1971-4904-930d-3e1b13030028
+    Materials/Prong315|Prong315|GraphPassInfo: !<reference> 3a4022f1-4c1d-4d90-beee-b7a76e821c2c
+    Materials/Prong45: !<reference> 3e90d507-df70-4acb-839c-f12668f0015c
+    Materials/Prong45|Prong45|GraphPassInfo: !<reference> 9e41a0c8-3b2e-49fc-b82b-cff3163d0bea
     Meshes/Mesh: !<reference> eb104ffa-6ea9-4d21-aa0f-677792f8333b
     Meshes/Mesh1: !<reference> cf2888f6-a017-4c10-9e30-d7424e1d8b9d
     Meshes/Mesh2: !<reference> 7b8456a1-17e8-448a-a502-528bf9f12d20

@@ -1,21 +1,21 @@
 - !<AssetImportMetadata/d8f02e7b-3b81-4b81-8d8d-9de797cda731>
   ImportedAssetIds:
-    .hidden/mat_0: !<reference> 4d1894af-9fa0-45db-a69d-5f0502d25de4
+    .hidden/HeatedOil: !<reference> 18ddc239-c96c-4db3-a845-91cd3aa7ece7
     26ba073d67b9d0dd: !<reference> ffcb6293-cbcb-4756-b790-d0abaa7fd4bb
     88ab437fd121cc69: !<reference> 34a13c16-b74c-4dcd-92e6-7a33e6fde07e
     8c2c6f3cf8d060fd: !<reference> e44f5ada-894b-4be0-9383-63eb1b23bf52
-    Materials/mat_0: !<reference> c820da11-8419-472d-a685-c466fb768af7
-    Materials/mat_0|mat_0|GraphPassInfo: !<reference> ba2a1b46-4518-4115-9a27-79bab0a47935
-    Materials/mat_1: !<reference> 7cad81d8-544a-46d8-aa14-67ec3bcaaa4f
-    Materials/mat_1|mat_1|GraphPassInfo: !<reference> 74641c23-09b7-4433-845e-0965dc595754
-    Materials/mat_2: !<reference> a0216ced-f3b0-4444-92ac-0653312a6db4
-    Materials/mat_2|mat_2|GraphPassInfo: !<reference> 98458176-88aa-4da4-bf5e-91e3b5cc3e33
-    Materials/mat_3: !<reference> 344a5312-4cba-4a0d-afdb-d6b98a41598f
-    Materials/mat_3|mat_3|GraphPassInfo: !<reference> 4bece650-3e08-434f-adb2-8d4a23a47e04
-    Materials/mat_4: !<reference> df7880bf-da76-4706-bf87-50f741ac7956
-    Materials/mat_4|mat_4|GraphPassInfo: !<reference> 70ab1c83-0bd2-43cb-a99d-0bf591c2e462
-    Materials/mat_5: !<reference> d8276638-8346-40e4-b2a2-904b1bfc194b
-    Materials/mat_5|mat_5|GraphPassInfo: !<reference> 31dcd9b4-cfb4-459f-a776-9697cff042b8
+    Materials/HeatedOil: !<reference> 27c5cc79-809d-4c60-9e4b-75049dd18338
+    Materials/HeatedOil|HeatedOil|GraphPassInfo: !<reference> 97322da1-7d9d-4bab-a915-8054ea3c3e3b
+    Materials/Rivet1: !<reference> af20454d-4560-4525-978c-20dac633c7dc
+    Materials/Rivet1|Rivet1|GraphPassInfo: !<reference> a19f99c6-d9c1-428f-9ef4-4a15f07ce018
+    Materials/Rivet2: !<reference> 2fe3c2d2-8d83-40fc-be96-e60b47ce4049
+    Materials/Rivet2|Rivet2|GraphPassInfo: !<reference> 9f47837e-6c43-49c3-89b6-25614624cc6f
+    Materials/SkilletBody: !<reference> 4709ffb9-8578-4919-a92f-dac481d11d69
+    Materials/SkilletBody|SkilletBody|GraphPassInfo: !<reference> 8989db02-5da2-4683-87fc-b279f23d6c02
+    Materials/SkilletHandle: !<reference> 5c9e6264-69df-4e99-9085-9d7572cb91e9
+    Materials/SkilletHandle|SkilletHandle|GraphPassInfo: !<reference> 04b2ea6c-94e3-4b49-b796-b1526de7077f
+    Materials/SkilletRim: !<reference> 68098e59-a1f2-4720-afd2-d2361c11ed3c
+    Materials/SkilletRim|SkilletRim|GraphPassInfo: !<reference> 65e255ce-463c-414f-aa00-7d5efefa431c
     Meshes/Mesh: !<reference> 79d70787-92ff-48c5-8e6f-f9609a01d4ef
     Meshes/Mesh1: !<reference> a24f27eb-a213-4ec1-8063-48cb2ec906a3
     Meshes/Mesh2: !<reference> 7c99507b-e232-4c71-90ba-53db3aeeeaf3

@@ -1,17 +1,17 @@
 - !<AssetImportMetadata/d5c39f0d-2ebe-413c-b149-6dec76d33887>
   ImportedAssetIds:
-    .hidden/mat_0: !<reference> 3170a09e-b745-435a-b632-19b09838c6d3
+    .hidden/LidAccentBand: !<reference> 1f1c1972-2ea0-48f5-8710-e851e0a45aa8
     26ba073d67b9d0dd: !<reference> e4d45a28-7eb1-46a7-9bc7-7ced426ff500
     88ab437fd121cc69: !<reference> de634862-cc69-4157-85ef-c6125fe0aa75
     8c2c6f3cf8d060fd: !<reference> e152f5e1-acc6-47d6-93de-4d307b0ba174
-    Materials/mat_0: !<reference> 94f17f3c-fe8f-44e9-948a-01d9a8723f90
-    Materials/mat_0|mat_0|GraphPassInfo: !<reference> 8b89cae8-644f-4744-b9c0-470d79e500ff
-    Materials/mat_1: !<reference> b9c91c6d-5c6b-4fe8-9656-b44c877dac68
-    Materials/mat_1|mat_1|GraphPassInfo: !<reference> cfcb383f-6fb1-4649-9c0e-9d001eb91285
-    Materials/mat_2: !<reference> 91e7f493-6a8c-48a4-9699-4c6d2c35a2c7
-    Materials/mat_2|mat_2|GraphPassInfo: !<reference> 30977903-d0f6-4f22-91f3-0cf2fcd5df1d
-    Materials/mat_3: !<reference> 1c4dfd9f-196f-4de0-843f-ef2606528f53
-    Materials/mat_3|mat_3|GraphPassInfo: !<reference> d531aa1d-1d75-4fb1-9eb1-850e92373aaf
+    Materials/LidAccentBand: !<reference> c540c156-f527-454b-a020-c7713ab5416a
+    Materials/LidAccentBand|LidAccentBand|GraphPassInfo: !<reference> 6159e4bd-6434-4a15-8c72-b66c114dc56a
+    Materials/LidDome: !<reference> 7fe44300-9faf-4d21-8d74-20a9e345b2e4
+    Materials/LidDome|LidDome|GraphPassInfo: !<reference> 0a7f7fa7-6555-4f8b-8862-5ff03994dee0
+    Materials/LidHandle: !<reference> e93ef59c-7bb2-4daf-ae02-64dfbf0acadc
+    Materials/LidHandle|LidHandle|GraphPassInfo: !<reference> 925dfeb7-83da-461c-890d-9276cbf30919
+    Materials/LidRim: !<reference> e97ac00a-f0cf-4d8b-bcdd-7c8a67ac57a3
+    Materials/LidRim|LidRim|GraphPassInfo: !<reference> 1d720b42-8358-4495-bf2c-8bd3c133fea3
     Meshes/Mesh: !<reference> 9e9c9398-21c8-4e58-bcae-ed9bfd91eaac
     Meshes/Mesh1: !<reference> 0f77805a-dfd8-4b9d-a967-6f903a928b1e
     Meshes/Mesh2: !<reference> ce335b3e-3bd1-441e-be52-3c258f5b74b2

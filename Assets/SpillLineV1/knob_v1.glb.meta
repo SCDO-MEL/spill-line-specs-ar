@@ -1,19 +1,19 @@
 - !<AssetImportMetadata/0f17455b-9adf-4421-be28-0713f46e8011>
   ImportedAssetIds:
-    .hidden/mat_0: !<reference> 1fc77ce7-6b0f-47c5-aa73-3e83ab65d428
+    .hidden/KnobBezel: !<reference> f543494c-b6cb-4e5f-9a71-c4a3e5071968
     26ba073d67b9d0dd: !<reference> a75825ae-ea9f-437a-8b51-9f5c51bbf17b
     88ab437fd121cc69: !<reference> d8cc5d25-c531-42b3-9ac1-2ef817b37526
     8c2c6f3cf8d060fd: !<reference> 3327d9dd-1d09-4dfb-b188-9de772ab5140
-    Materials/mat_0: !<reference> 560de6bf-c120-437f-92d1-cba29cdb00ed
-    Materials/mat_0|mat_0|GraphPassInfo: !<reference> e6678719-7a6f-46c2-8c0b-ab9f3132a9a3
-    Materials/mat_1: !<reference> 02e706e9-cdcc-49fc-8223-4e95eb1f2079
-    Materials/mat_1|mat_1|GraphPassInfo: !<reference> 3d2d3320-4b04-4495-b3a4-1841bc7662bb
-    Materials/mat_2: !<reference> 12f1f3d8-ae58-4d29-824a-1e8c71403f70
-    Materials/mat_2|mat_2|GraphPassInfo: !<reference> f5cc0384-5c19-4989-8703-7fc871d971c4
-    Materials/mat_3: !<reference> 36534500-763d-44f4-aae1-c3438002a573
-    Materials/mat_3|mat_3|GraphPassInfo: !<reference> 9385918c-a0d6-450d-8048-61c826e3fbf6
-    Materials/mat_4: !<reference> 912ecb39-e9e0-4e45-b6fa-3025a057c1bd
-    Materials/mat_4|mat_4|GraphPassInfo: !<reference> 6013e44d-b5eb-4648-9684-952417dd1dbf
+    Materials/KnobBezel: !<reference> 951c4ffc-ff01-444e-b903-ca45511e22c8
+    Materials/KnobBezel|KnobBezel|GraphPassInfo: !<reference> 654ac687-d669-405a-ac47-f2ecf70b81f5
+    Materials/KnobDial: !<reference> c87726bf-4df5-48cc-a077-8c1c24c95b60
+    Materials/KnobDial|KnobDial|GraphPassInfo: !<reference> 02f84a0f-b8e5-444a-a23a-9c21db8ed391
+    Materials/KnobGlowRing: !<reference> b26efc1e-3f11-4b49-87d7-a8dfea6f2c0c
+    Materials/KnobGlowRing|KnobGlowRing|GraphPassInfo: !<reference> ab41ad23-7672-44c7-ad94-b8df95cfae5c
+    Materials/KnobGripBar: !<reference> 94c727c6-5c2e-4ff1-9274-6b886c8bc41c
+    Materials/KnobGripBar|KnobGripBar|GraphPassInfo: !<reference> ce22d73a-a0be-4e11-b705-3069d8321fe6
+    Materials/KnobPointer: !<reference> f28a11ba-cf4b-490d-871e-b9f2fe22efe0
+    Materials/KnobPointer|KnobPointer|GraphPassInfo: !<reference> 1c8798f1-f165-4070-a830-1ff8ca23686d
     Meshes/Mesh: !<reference> c4735cfb-e123-4357-9b7a-d093fd99c25e
     Meshes/Mesh1: !<reference> 9c5f245a-f768-4e63-be61-8e69de8456df
     Meshes/Mesh2: !<reference> f357ded9-6495-420c-9177-38ae6f339f37
