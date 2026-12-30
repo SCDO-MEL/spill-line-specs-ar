@@ -1,0 +1,133 @@
+- !<AssetImportMetadata/0e4a02f8-1dfd-43af-a0e5-9351be34457e>
+  ImportedAssetIds:
+    .hidden/CardMat: !<reference> 6ff6e4e9-789f-44cd-b53a-8019f2407b71
+    06ceb5bf980cccbc: !<reference> 63b78f8e-3c15-4703-801b-cb0562744868
+    11c3e40bed166834: !<reference> f2ac9668-9f7d-42c3-98e5-992c25f89205
+    26ba073d67b9d0dd: !<reference> 2b7c95e0-5201-4585-9b85-31351a90bf48
+    88ab437fd121cc69: !<reference> e2c648b1-1fcd-4bf3-b8ef-533dbb902d6a
+    8c2c6f3cf8d060fd: !<reference> 188c24f9-4a13-4089-972c-738e2099178e
+    Materials/CardMat: !<reference> ce1f5ebe-bb83-49cf-bfdc-b0b7149ddb36
+    Materials/CardMat|CardMat|GraphPassInfo: !<reference> c44f5d4a-9cfd-4607-911a-7ff245ac0278
+    Meshes/CardMesh: !<reference> dac90e54-d14e-4ad4-a1aa-22886d83befb
+    Scene: !<reference> 40add76a-9c76-4896-9414-e8115893aa11
+    Textures/texture: !<reference> a149d16d-5be7-4813-a5f0-8d100fee88e5
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 40add76a-9c76-4896-9414-e8115893aa11
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 943f1111-b9c9-471a-a49c-42c2481eedd3
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/188c24f9-4a13-4089-68d3-8c71df66e871>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f2ac9668-9f7d-42c3-671a-66d3da076dfa
+  Components:
+    []
+- !<SceneObject/2b7c95e0-5201-4585-647a-cecae56f40b7>
+  PrefabRemaps:
+    []
+  Name: card_hud_step2_v1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e2c648b1-1fcd-4bf3-4710-acc2446fd295
+  Components:
+    []
+- !<RenderMeshVisual/63b78f8e-3c15-4703-7fe4-34fa9d8bb797>
+  PrefabRemaps:
+    []
+  Name: CardMesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ce1f5ebe-bb83-49cf-bfdc-b0b7149ddb36
+  Mesh: !<reference> dac90e54-d14e-4ad4-a1aa-22886d83befb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/943f1111-b9c9-471a-a49c-42c2481eedd3>
+  Prototype: !<ObjectOwner/8ab23917-50b5-4bda-b6fa-75f0c55bd980>
+    PackagePath: ""
+    objects:
+      - !<own> 2b7c95e0-5201-4585-647a-cecae56f40b7
+- !<SceneObject/e2c648b1-1fcd-4bf3-4710-acc2446fd295>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 188c24f9-4a13-4089-68d3-8c71df66e871
+  Components:
+    []
+- !<SceneObject/f2ac9668-9f7d-42c3-671a-66d3da076dfa>
+  PrefabRemaps:
+    []
+  Name: Card
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 63b78f8e-3c15-4703-7fe4-34fa9d8bb797
