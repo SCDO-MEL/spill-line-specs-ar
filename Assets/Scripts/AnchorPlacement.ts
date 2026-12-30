@@ -21,19 +21,32 @@ export class AnchorPlacement extends BaseScriptComponent {
 
   onAwake(): void {
     this.createEvent("OnStartEvent").bind(() => {
+      this.hidePlacementVisuals()
       const wait = this.createEvent("DelayedCallbackEvent")
       wait.bind(() => this.initialize())
       wait.reset(0.25)
     })
+    // UIKit restores its button visuals when placement objects are re-enabled.
+    // Keep those visuals hidden before rendering, including after every Replay.
+    this.createEvent("LateUpdateEvent").bind(() => this.hidePlacementVisuals())
+  }
+  private hidePlacementVisuals(): void {
+    this.hideButtonCircleVisuals(this.stoveMarker)
+    this.hideButtonCircleVisuals(this.lidMarker)
+    this.hideButtonCircleVisuals(this.placementSurface)
   }
   private hideButtonCircleVisuals(root: SceneObject): void {
     if (!root) return
     const n = root.name
     if (n !== "StoveReticleQuad" && n !== "LidReticleQuad") {
       const rmvs = root.getComponents("Component.RenderMeshVisual") as RenderMeshVisual[]
-      for (let i = 0; i < rmvs.length; i++) rmvs[i].enabled = false
+      for (let i = 0; i < rmvs.length; i++) {
+        if (rmvs[i].enabled) rmvs[i].enabled = false
+      }
       const imgs = root.getComponents("Component.Image") as Image[]
-      for (let i = 0; i < imgs.length; i++) imgs[i].enabled = false
+      for (let i = 0; i < imgs.length; i++) {
+        if (imgs[i].enabled) imgs[i].enabled = false
+      }
       for (let i = 0; i < root.getChildrenCount(); i++) {
         this.hideButtonCircleVisuals(root.getChild(i))
       }
@@ -43,9 +56,7 @@ export class AnchorPlacement extends BaseScriptComponent {
     SIK.HandInputData.getDominantHand()
     this.stoveAnchor.getTransform().setWorldPosition(this.defaultStove)
     this.lidAnchor.getTransform().setWorldPosition(this.defaultLid)
-    this.hideButtonCircleVisuals(this.stoveMarker)
-    this.hideButtonCircleVisuals(this.lidMarker)
-    this.hideButtonCircleVisuals(this.placementSurface)
+    this.hidePlacementVisuals()
     this.stoveMarkerButton.onTriggerUp.add((event) => this.recordMarkerPinch(0, event.interactor.planecastPoint))
     this.lidMarkerButton.onTriggerUp.add((event) => this.recordMarkerPinch(1, event.interactor.planecastPoint))
     this.placementSurfaceButton.onTriggerUp.add((event) => this.recordMarkerPinch(this.state.placementStep, event.interactor.planecastPoint))
@@ -85,5 +96,6 @@ export class AnchorPlacement extends BaseScriptComponent {
     this.stoveMarker.enabled = show && this.state.placementStep < 1
     this.lidMarker.enabled = show && this.state.placementStep === 1
     this.placementSurface.enabled = show
+    this.hidePlacementVisuals()
   }
 }
